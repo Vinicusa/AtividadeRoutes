@@ -1,0 +1,14 @@
+{
+  "name": "atividade-routes",
+  "version": "1.0.0",
+  "description": "Atividade prática de modularização de rotas com express.Router()",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
